@@ -4,13 +4,15 @@ import {getFirestore} from "firebase/firestore"
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyB9NomQPgAoQ6B1c64XhN3ahqN0U1Fe3YU",
-  authDomain: "mern-df125.firebaseapp.com",
-  projectId: "mern-df125",
-  storageBucket: "mern-df125.appspot.com",
-  messagingSenderId: "757150184874",
-  appId: "1:757150184874:web:16b30a921277ea328527d3"
+  apiKey: "AIzaSyBTTFHCR5GPm70WtdD76Om1QlriVTL-mYE",
+  authDomain: "yourtube3222.firebaseapp.com",
+  projectId: "yourtube3222",
+  storageBucket: "yourtube3222.firebasestorage.app",
+  messagingSenderId: "794837220889",
+  appId: "1:794837220889:web:b69a087bbde48db21df488",
+  measurementId: "G-9V92WT1YFL"
 };
+
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
