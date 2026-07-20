@@ -43,6 +43,7 @@ Or watch the demo [here.](https://youtu.be/CJEoNpLgRRw?si=8F2vfGwuBO03jRsH)
 
 ```bash
 SECRET_KEY=your-secret-key
+mongodb+srv://mahajankshitij107:<db_password>@cluster0.pfpc87f.mongodb.net/?appName=Cluster0
 EMAIL=email-to-use-as-nodemailer-service
 PASSWORD=google-app-password
 ```
